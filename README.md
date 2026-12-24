@@ -6,6 +6,8 @@ Graba todo tu escritorio en Windows y guarda los últimos 30 segundos a 10 minut
 
 Windows 10 u 11 de 64 bits, 66 MB. Página: https://mh-clipper.github.io/MH-CLIPPER/
 
+[Pruébalo en el navegador](https://mh-clipper.github.io/MH-CLIPPER/) sin instalar nada.
+
 <img src="panel.png" width="320" alt="Panel de MH CLIPPER">
 
 | Atajo | Qué hace |
