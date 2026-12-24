@@ -21,4 +21,8 @@ El instalador no tiene firma digital, así que Windows puede avisar de un editor
 
 Los videos se guardan en `Videos\MH Clipper`. Incluye [FFmpeg](https://ffmpeg.org) 6.0 (GPLv3); su licencia viene en la carpeta del programa y su código fuente está en https://ffmpeg.org/releases/.
 
+## MH Crosshair
+
+50 miras editables para tus juegos. [Pruébalas y descárgala](https://mh-clipper.github.io/crosshair/).
+
 Hecho por DP.
