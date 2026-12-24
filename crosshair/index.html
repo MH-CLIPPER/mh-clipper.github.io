@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MH Crosshair: 50 miras para tus juegos</title>
+<meta name="description" content="50 miras que editas a tu gusto y se quedan en el centro de tu pantalla. Pruébalas aquí y descarga la app para Windows.">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="../style.css?v=6"><link rel="stylesheet" href="crosshair.css?v=6"></head><body><nav class="apps" aria-label="Apps de MH"><a href="/">MH CLIPPER</a><a href="/crosshair/" aria-current="page">MH Crosshair</a></nav>
+<section class="top"><div class="intro"><h1>MH Crosshair</h1><p>50 miras que cambias a tu gusto y se quedan en el centro de la pantalla mientras juegas.</p>
+<a class="dl" href="MH-Crosshair-Setup.exe" download>Descargar para Windows</a><small>Windows 10 u 11, 170 KB, gratis. Arranca sola al prender la PC.</small></div>
+<div class="range"><canvas id="range" aria-label="Campo de práctica: tu mira sigue al ratón"></canvas><div class="hud"><output id="hits">0 aciertos</output><div id="scn" class="scn"></div></div></div></section>
+<section class="lab"><div class="gal"><h2>Elige una mira</h2><div id="tiles" class="tiles"></div></div>
+<div class="edit"><h2>Hazla tuya</h2><div class="sws" id="sws"></div><div id="ed"></div>
+<div class="act"><button class="dl" id="copy">Copiar código</button><button class="btn" id="paste">Pegar código</button><button class="btn" id="share">Copiar enlace</button></div><p class="msg" id="msg" role="status">En la app, pulsa Pegar código y tendrás esta misma mira.</p></div></section>
+<main><h2>En tu PC</h2><dl><dt>Siempre en el centro</dt><dd>Se dibuja encima del juego y deja pasar los clics. <kbd>Alt+C</kbd> la quita o la pone.</dd>
+<dt>Todo se edita</dt><dd>Tamaño, largo, grosor, separación, punto, círculo, giro, color, contorno y opacidad. <kbd>Alt+X</kbd> abre el editor.</dd>
+<dt>Tus miras guardadas</dt><dd>Guarda las que quieras y pásalas a tus amigos con un código corto.</dd>
+<dt>Se esconde al apuntar</dt><dd>Si quieres, desaparece mientras mantienes el clic derecho.</dd></dl>
+<h2>Cómo instalarlo</h2><ol><li>Pulsa <b>Descargar para Windows</b> y abre <b>MH-Crosshair-Setup.exe</b>.</li><li>Si Windows avisa de un editor desconocido, es porque el instalador no tiene firma digital. Pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</li><li>Pon tu juego en <b>ventana sin bordes</b>. En pantalla completa exclusiva Windows no deja dibujar encima.</li><li>Antes de usarla en un juego competitivo, mira si sus reglas permiten miras externas.</li></ol></main>
+<footer><span>MH Crosshair, por DP</span></footer><div class="music" id="music" role="region" aria-label="Música">
+<button id="mplay" aria-label="Reproducir"><svg viewBox="0 0 24 24"><path id="mico" d="M7 4l13 8-13 8z"/></svg></button>
+<div class="mt"><b>Beat MH</b><span id="mst">Instrumental de DP</span></div>
+<span class="tm" id="mnow">0:00</span><input type="range" id="mpos" min="0" max="1000" value="0" aria-label="Posición de la canción"><span class="tm" id="mend">0:00</span>
+<button id="mmute" aria-label="Silenciar"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9z"/><path id="mwave" d="M15.500 8.500a5 5 0 0 1 0 7M18 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><input type="range" id="mvol" value="40" aria-label="Volumen"></div>
+<script src="miras.js?v=6"></script><script src="crosshair.js?v=6"></script><script src="../music.js?v=6"></script></body></html>
